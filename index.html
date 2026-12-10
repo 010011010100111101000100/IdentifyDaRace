@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hospital Pull: Fixed 3D</title>
+    <title>Hospital Pull: First Person</title>
     <style>
         :root {
             --wall-color: #2c3e50;
@@ -27,10 +27,11 @@
         #world {
             width: 100vw;
             height: 100vh;
-            perspective: 800px; /* Stronger perspective for depth */
+            perspective: 600px; /* Stronger perspective for depth */
             overflow: hidden;
             position: relative;
-            background: radial-gradient(circle, #2a2a2a 0%, #000000 100%); /* Fallback gradient */
+            /* Fallback gradient for lighting */
+            background: radial-gradient(circle, #2a2a2a 0%, #000000 100%);
         }
 
         #camera {
@@ -599,3 +600,4 @@
 
 </script>
 </body>
+</html
